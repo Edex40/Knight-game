@@ -1,0 +1,27 @@
+# Unreal build products and local caches
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# Local run logs
+Saved_*.log
+*.log
+
+# Study-only reference repositories (cloned by Tools/clone_refs.sh, never part of the game)
+References/
+
+# Local tooling state
+.freebuff/
+
+# OS / IDE noise
+.DS_Store
+Thumbs.db
